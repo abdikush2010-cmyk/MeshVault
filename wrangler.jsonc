@@ -18,7 +18,7 @@
     {
       "binding": "DB",
       "database_name": "meshvault",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "758ba0f1-6e14-418e-9141-42c3af05cbbd",
       "migrations_dir": "migrations"
     }
   ],
